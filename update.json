@@ -1,0 +1,6 @@
+{
+  "version": "1.0.0",
+  "url": "https://raw.githubusercontent.com/wbsterservice-ux/maro-loader-file/main/maro.gg.exe",
+  "sha256": "af174a070c6dd40fe32519f62ed0bdf6dfe2802c495e3b077a13116155a28269",
+  "notes": "Initial release of the maro.gg single-exe loader."
+}
